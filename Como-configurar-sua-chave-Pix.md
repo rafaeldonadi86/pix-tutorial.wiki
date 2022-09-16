@@ -19,7 +19,7 @@ Após selecionar efetivamente será definida qual será a chave Pix, os tipos s�
 * E-mail
 * Aleatória
 
-Os três primeiros tipos, a chave é gerada a partir da informação fornecida pelo cliente, sendo possível ter apenas uma chave para cada tipo. Já para a chave aleatória, através de uma combinação de informações, a chave é gerada automaticamente pelo banco. Neste exemplo, será adotado o tipo de chave **Celular** para cadastro. Ao selecionar, é necessário informar o código do país (que já vem carregado por padrão para o Brasil) e número do celular no formato (DDD) + **NÚMERO**. Ao confirmar, enviado via SMS o código para validação do cadastro. Basta indicá-lo e prosseguir.
+Os três primeiros tipos, a chave é gerada a partir da informação fornecida pelo cliente, sendo possível ter apenas uma chave para cada tipo. Já para a chave aleatória, através de uma combinação de informações, a chave é gerada automaticamente pelo banco. Neste exemplo, será adotado o tipo de chave **Celular** para cadastro. Ao selecionar, é necessário informar o código do país (que já vem carregado por padrão para o Brasil) e número do celular no formato **(DDD)** + **Número**. Ao confirmar, enviado via SMS o código para validação do cadastro. Basta indicá-lo e prosseguir.
 Será apresentado um resumo de informações gerais acerca do cadastro e o que os usuários que utilizarem a chave (para realizar transferências), enxergaram ao preencher os dados.
 Ao finalizar, a chave é criada onde é apresentada a mensagem de sucesso e um breve resumo dos dados vinculados a chave.
 
