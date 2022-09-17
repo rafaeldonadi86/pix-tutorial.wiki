@@ -23,7 +23,3 @@ Os três primeiros tipos, a chave é gerada a partir da informação fornecida p
 Será apresentado um resumo de informações gerais acerca do cadastro e o que os usuários que utilizarem a chave (para realizar transferências), enxergaram ao preencher os dados.
 Ao finalizar, a chave é criada onde é apresentada a mensagem de sucesso e um breve resumo dos dados vinculados a chave.
 
-
-
-![1](https://user-images.githubusercontent.com/113721696/190831912-334f4487-2fd6-49e7-8c4d-5f44205ba0c9.jpg)
-
