@@ -2,7 +2,7 @@
 Pix é um meio de pagamento criado pelo Banco Central para permitir que os recursos sejam transferidos entre contas de forma rápida e a qualquer hora ou dia. 
 
 # Introdução
-Será apresentado o processo de cadastrar a chave Pix no aplicativo Itaú. O processo em si é bem simples e rápido, apenas sendo necessário atentar-se ao tipo de chave que será cadastrado.
+Neste tutorial será apresentado o processo de cadastrar a chave Pix no aplicativo Itaú. O processo em si é bem simples e rápido, apenas sendo necessário atentar-se ao tipo de chave que será cadastrado.
 
 # Processo
 Na tela inicial do aplicativo, é possível acessar o menu Pix, de três formas:
