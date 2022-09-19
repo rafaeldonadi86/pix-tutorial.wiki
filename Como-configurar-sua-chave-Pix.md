@@ -11,14 +11,14 @@ Na tela inicial do aplicativo, é possível acessar o menu Pix, de três formas:
 2. Acessando o menu através do atalho na tela inicial;
 3. Acessando o menu **Transações** -> **Pix**;
 
-Ao acessar o menu, são apresentadas as opções do Pix, é necessário selecionar a opção **Minhas chaves Pix** e a opção **Cadastrar chave**. Agora é necessário definir o tipo de chave Pix, os tipos são:
+Ao acessar o menu, são apresentadas as opções do Pix, selecionar a opção **Minhas chaves Pix** e **Cadastrar chave**. Agora é necessário definir o tipo de chave Pix, os tipos são:
 
 * CPF
 * Celular
 * E-mail
 * Aleatória
 
-**Observação:** para cada tipo de chave, é necessário indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_. 
+**Observação:** para cada tipo de chave, é obrigatório indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_. 
 
 Abaixo serão abordados os processos de cadastrado para cada um dos tipos de chave.
 
