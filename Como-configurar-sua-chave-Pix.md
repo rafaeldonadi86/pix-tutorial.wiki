@@ -18,7 +18,9 @@ Ao acessar o menu, são apresentadas as opções do Pix, é necessário selecion
 * E-mail
 * Aleatória
 
-Para cada tipo de chave, é necessário indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_. Abaixo serão abordados os processos de cadastrado para cada um dos tipos de chave.
+**Observação:** para cada tipo de chave, é necessário indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_. 
+
+Abaixo serão abordados os processos de cadastrado para cada um dos tipos de chave.
 
 ## CPF
 
@@ -31,7 +33,7 @@ Será apresentado um resumo de informações gerais acerca do cadastro e o que o
 
 ## E-mail
 
-A opção **E-mail**, permite que o usuário cadastre a chave desse tipo, o e-mail carregado por padrão é o do cadastro junto ao banco, onde é possível optar por utilizá-lo ou editar indicando um outro e-mail. Ao confirmar, será enviado o e-mail de validação (para o endereço utilizado), é necessário indicar o código. É apresentado um breve resumo do cadastro, finalizando a chave de e-mail está pronta para o uso.
+A opção **E-mail**, permite que o usuário cadastre a chave desse tipo, o e-mail carregado por padrão é o do cadastro junto ao banco, onde é possível optar por utilizá-lo ou editar indicando um outro e-mail. Ao confirmar, será enviado o e-mail de validação (para o endereço utilizado), é necessário indicar o código. É apresentado um breve resumo do cadastro, ao finalizar a chave de e-mail está pronta para o uso.
 
 ## Aleatória
 
