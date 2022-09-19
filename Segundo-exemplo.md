@@ -11,19 +11,18 @@ Na tela inicial do aplicativo, é possível acessar o menu Pix, de três formas:
 2. Acessando o menu através do atalho na tela inicial;
 3. Acessando o menu **Transações** -> **Pix**;
 
-Ao acessar o menu, são apresentadas as opções do Pix, é necessário selecionar a opção **Minhas chaves Pix** e a opção **Cadastrar chave**. Indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_.
-Agora é necessário definir o tipo de chave Pix, os tipos são:
+Ao acessar o menu, são apresentadas as opções do Pix, é necessário selecionar a opção **Minhas chaves Pix** e a opção **Cadastrar chave**. Agora é necessário definir o tipo de chave Pix, os tipos são:
 
 * CPF
 * Celular
 * E-mail
 * Aleatória
 
-Abaixo será abordado o processo de cadastrado para cada uma das chaves.
+Para cada tipo de chave, é necessário indicar qual tipo de conta a chave que será cadastrada ficará vinculada, ou seja, a conta em que os valores serão creditados ou debitados, sendo: _Conta corrente_ ou _Conta poupança_. Abaixo serão abordados os processos de cadastrado para cada um dos tipos de chave.
 
 ## CPF
 
-COnteúdo para cadastro do CPF e o que é específico
+Ao selecionar a opção **CPF**, o número do CPF já vem preenchido com base no cadastro junto ao banco, dessa forma, é necessário apenas finalizar o cadastro para o uso da chave.
 
 ## Celular
 
@@ -32,11 +31,11 @@ Será apresentado um resumo de informações gerais acerca do cadastro e o que o
 
 ## E-mail
 
-Conteúdo para cadastro do E-mail e a questão da confirmação
+A opção **E-mail**, permite que o usuário cadastre a chave desse tipo, o e-mail carregado por padrão é o do cadastro junto ao banco, onde é possível optar por utilizá-lo ou editar indicando um outro e-mail. Ao confirmar, será enviado o e-mail de validação (para o endereço utilizado), é necessário indicar o código. É apresentado um breve resumo do cadastro, finalizando a chave de e-mail está pronta para o uso.
 
 ## Aleatória
 
-Conteúdo para cadastro da aleatória e a confirmação
+Ao selecionar a opção **Aleatória**, não será necessário indicar nenhuma informação para cadastro, a chave é gerada automaticamente pelo banco numa combinação de letras e números.
 
 
 
